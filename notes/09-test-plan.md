@@ -5,7 +5,7 @@ _Author: Wynn T. Chimpaka (N02640373L), Role 9: Testing, Hand-check & Evaluation
 ## Hand-check plan
 **Purpose:** prove the program's per-row result is correct by recalculating 15 rows by hand in a spreadsheet.
 
-**Row selection rule (written down before checking):** from one month's file, take every [Nth] row starting at row [X] until we have 15. Rows are not picked by eye.
+**Row selection rule (written down before checking):** from one month's file, take every 500th row starting at row 50 until we have 15. Rows are not picked by eye.
 
 **Task being checked:** value per kg = value (£) ÷ net mass (kg), and commodity chapter = first 2 digits of the commodity code. Rows with zero or missing mass must be flagged, not divided.
 
